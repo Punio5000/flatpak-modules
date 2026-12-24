@@ -1,0 +1,8 @@
+# Fork of libadwaita 1.5
+name: libadapta
+buildsystem: meson
+sources:
+  - type: git
+    url: https://github.com/xapp-project/libadapta.git
+    tag: 1.5.0
+    commit: d9fe60c727dd006b7a4eb07a195f4c99a3f004d5

@@ -7,3 +7,4 @@ xapp-project:
 - libxapp
 - python3-xapp
 - xapp-symbolic-icons
+- libadapta (experimental)

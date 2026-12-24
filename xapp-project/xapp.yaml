@@ -1,0 +1,5 @@
+name: XApp
+modules:
+  - libxapp.yaml
+  - python3-xapp.yaml
+  - xapp-symbolic-icons.yaml

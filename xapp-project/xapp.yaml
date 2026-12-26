@@ -1,3 +1,6 @@
+# Use this module to get all of the modules
+# libadapta isn't included because it is
+# considered experimental
 name: XApp
 modules:
   - libxapp.yaml
